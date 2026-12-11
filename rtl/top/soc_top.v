@@ -7,7 +7,7 @@ module soc_top (
     // External Peripherals
     output wire [7:0]  gpio_out,
     output wire        uart_tx,
-
+    input  wire	       uart_rx,
     // Status Signals
     output wire        bottleneck_warn
 );

@@ -28,7 +28,7 @@ module wb_sram_ctrl #(
             wb_ack_o <= 1'b0;
             wb_dat_o <= 32'd0;
         end else begin
-            wb_ack_o <= 1 me1'b0;
+            wb_ack_o <= 1'b0;
             if (wb_cyc_i && wb_stb_i && !wb_ack_o) begin
                 wb_ack_o <= 1'b1; // Single-cycle ACK handshake
                 if (wb_we_i) begin
